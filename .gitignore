@@ -2,3 +2,8 @@ data/*.db
 data/*.db-journal
 data/reset-mail.log
 .DS_Store
+
+# Submission docs — keep these out of the repo (submit separately)
+ARCHITECTURE.md
+WRITEUP.md
+HOSTING.md
